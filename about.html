@@ -1,0 +1,199 @@
+﻿<!--Лб №6-->
+<!DOCTYPE html>
+
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about</title>
+    <link rel="stylesheet" href="style.about.css">
+    <script src="JavaScript.about.js" defer></script>
+</head>
+<body>
+    <header class="header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+            <label class="burger" for="nav-toggle"
+                   aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
+            <nav class="nav" aria-label="Основная навигация">
+                <a href="HTMLPage1.html">Главная</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+            </nav>
+            <button class="theme-toggle" type="button" id="theme-toggle" disabled title="Реализуем на лекции №9"
+                    aria-label="Переключить тему">
+                ☾
+            </button>
+            <a class="header-cta" href="#contact">Обсудить проект <span>↗</span></a>
+        </div>
+    </header>
+    <main>
+        <div class="I">
+            <h2>Обо мне</h2>
+            <h3>Немного обо мне</h3>
+            <section class="info">
+                <div class="dir">
+                    <h5 id="name">ФИО</h5>
+                    <p id="city">Город</p>
+                    <p id="profession">Профессия</p>
+                    <p id="age">Возраст</p>
+                    <p id="vop">Студент???</p>
+                </div>
+
+                <div class="dir">
+                    <h4>Кратко о себе</h4>
+                    <p id="text">Текст</p>
+                </div>
+                <div class="foto">
+                    <img src="фото.jpg" alt="foto" />
+                </div>
+            </section>
+
+            <section>
+                <h3>Моя статистика</h3>
+
+                <div class="static">
+                    <div class="card">
+                        <div>
+                            <p>Завершено проектов</p>
+                            <h5 id="projects">...</h5>
+                        </div>
+                        <div>
+                            <p>✅</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div>
+                            <p>Новых проектов</p>
+                            <h5 id="nprojects">...</h5>
+                        </div>
+                        <div>
+                            <p>➕</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div>
+                            <p>Месяцев обучения</p>
+                            <h5 id="hzkaknapisat">...</h5>
+                        </div>
+                        <div>
+                            <p>📆</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div>
+                            <p>Часов кода</p>
+                            <h5 id="hours">...</h5>
+                        </div>
+                        <div>
+                            <p>< / ></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div id="nproject">
+            <h4>Сейчас я работаю над проектом</h4>
+            <h5>Название проекта</h5>
+        </div>
+        <section class="pre-footer">
+            <img src="https://cdn-icons-png.flaticon.com/512/117/117944.png" alt="лампочка" />
+            <div class="fact">
+                <h5>Интересный факт</h5>
+                <p>Я верю, что технологии меняют мир к лучшему, и хочу быть частью этих изменений!</p>
+            </div>
+        </section>
+
+        <!--Лб №7-->
+
+<!-- Лабораторная работа №7 -->
+<section class="sactions" id="lab-work">
+
+    <!-- Задание 1 -->
+    <section class="lab-section" id="developer-level">
+        <h3>Мой уровень разработчика</h3>
+
+        <div class="lab-result">
+            <p>Уровень: <strong id="level">...</strong></p>
+            <p>Возрастной статус: <strong id="ageStatus">...</strong></p>
+            <p>Статус Junior: <strong id="juniorStatus">...</strong></p>
+            <p id="projectsError" class="error-text"></p>
+        </div>
+    </section>
+
+
+    <!-- Задание 2 -->
+    <section class="lab-section" id="access-price">
+        <h3>Доступ и стоимость услуг</h3>
+
+        <div class="lab-result">
+            <p>Доступ: <strong id="accessStatus">...</strong></p>
+            <p>Базовая цена: <strong id="priceOutput">...</strong></p>
+            <p>Скидка: <strong id="discountPercentOutput">...</strong></p>
+            <p>Сумма скидки: <strong id="discountAmountOutput">...</strong></p>
+            <p>Итоговая стоимость: <strong id="finalPriceOutput">...</strong></p>
+            <p id="priceError" class="error-text"></p>
+        </div>
+    </section>
+
+
+    <!-- Задание 3 -->
+    <section class="lab-section" id="project-category">
+        <h3>Категория проекта</h3>
+            
+        <div class="lab-result">
+            <label for="projectType">Выберите категорию проекта:</label>
+            <select id="projectType">
+                <option value="web">Веб-сайт</option>
+                <option value="mobile">Мобильное приложение</option>
+                <option value="game" selected>Игра</option>
+                <option value="design">Дизайн</option>
+                <option value="other">Другое</option>
+            </select>
+            <p>Категория: <strong id="categoryName">...</strong></p>
+            <p>Описание: <strong id="categoryDescription">...</strong></p>
+            <p>Пример проекта: <strong id="categoryExample">...</strong></p>
+        </div>
+    </section>
+
+
+    <!-- Задание 4 -->
+    <section class="lab-section" id="developer-summary">
+        <h3>Итоговая карточка разработчика</h3>
+
+        <div class="developer-card">
+            <p>Имя: <strong id="summaryName">...</strong></p>
+            <p>Возраст: <strong id="summaryAge">...</strong></p>
+            <p>Возрастной статус: <strong id="summaryAgeStatus">...</strong></p>
+            <p>Количество проектов: <strong id="summaryProjects">...</strong></p>
+            <p>Уровень: <strong id="summaryLevel">...</strong></p>
+            <p>Опыт: <strong id="summaryExperience">...</strong></p>
+            <p>Возможность Junior: <strong id="summaryJunior">...</strong></p>
+            <p>Категория: <strong id="summaryCategory">...</strong></p>
+            <p>Описание: <strong id="summaryDescription">...</strong></p>
+            <p>Пример проекта: <strong id="summaryExample">...</strong></p>
+            <p>Доступ: <strong id="summaryAccess">...</strong></p>
+            <p>Базовая стоимость: <strong id="summaryBasePrice">...</strong></p>
+            <p>Скидка: <strong id="summaryDiscount">...</strong></p>
+            <p>Итоговая стоимость: <strong id="summaryFinalPrice">...</strong></p>
+            <p>Статус проекта: <strong id="summaryProjectStatus">...</strong></p>
+        </div>
+    </section>
+
+</section>
+
+    </main>
+    <footer>
+        <p id="developer-name">Имя</p>
+        <p id="developer-position">Профессия</p>
+        <p id="developer-city">Город</p>
+        <p id="developer-email">Email</p>
+
+        <p id="stat-projects">0</p>
+        <p id="stat-experience">0</p>
+    </footer>
+
+</body>
+</html>
