@@ -1550,3 +1550,40 @@ body.dark-theme .theme-toggle {
         color: #ffffff;
         border-color: #7455e8;
     }
+
+    /*Для лб №15*/
+#blog-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+.blog-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.blog-comments {
+    border-top: 1px solid var(--border);
+    padding-top: .75rem;
+    display: grid;
+    gap: .5rem;
+}
+
+@media (max-width: 60rem) {
+    #blog-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 48rem) {
+    #blog-list {
+        grid-template-columns: 1fr;
+    }
+}

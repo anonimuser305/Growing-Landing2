@@ -6,13 +6,13 @@
     <meta name="description" content="Учебный проект Growing Landing — портфолио веб-разработчика">
     <title>Growing Landing — портфолио</title>
     <link rel="stylesheet" href="StyleSheep1.css">
-    <script src="Script1.js" defer></script>
+    <!--<script src="Script1.js" defer></script>
     <script src="Script2.js" defer></script>
     <script src="Script3.js" defer></script>
     <script src="Script4.js" defer></script>
     <script src="Script5.js" defer></script>
-    <script src="Script6.js" defer></script>
-    <script src="Script7.js" defer></script>
+    <script src="Script6.js" defer></script>-->
+    <script type="module" src="./js/main.js"></script>
 </head>
 
 <body>
@@ -22,8 +22,8 @@
             <input class="nav-toggle" type="checkbox" id="nav-toggle">
             <label class="burger" for="nav-toggle"
                    aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
-            <nav class="nav" aria-label="Основная навигация">
-                <a href="about.html">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+            <nav class="nav" aria-label="Основная навигация" >
+                <a href="about.html">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a><a href="#blog">Blog</a>
             </nav>
             <button class="theme-toggle" type="button" id="theme-toggle"
                     aria-label="Переключить тему">
@@ -165,36 +165,41 @@
     </div>-
 
 
-            <div class="projects-grid" id="projects-list">
-                    <p class="projects-count" id="projects-count"></p>
+    <div class="projects-grid" id="projects-list">
+        <p class="projects-count" id="projects-count"></p>
         <p class="empty-state" id="empty-state" hidden>Проекты по заданным условиям не найдены.</p>
         <button type="button" class="button button-outline" id="show-more-btn">Показать ещё</button>
-        <article class="project-card project-lilac">
-            <div class="project-art">
-                <span class="art-window"><i></i><i></i><i></i><b></b><b></b></span><span class="art-big">01</span>
+        <!--Сетка?????????????????????-->
+        <p id="content-status" role="status" hidden></p>
+        <button id="retry" type="button" hidden>Повторить</button>
+        <div class="projects-grid" id="projects-list"></div>
+        <p class="projects-count" id="projects-count"></p>
+        <!--<article class="project-card project-lilac">
+        <div class="project-art">
+            <span class="art-window"><i></i><i></i><i></i><b></b><b></b></span><span class="art-big">01</span>
+        </div>
+        <div class="project-meta">
+            <div>
+                <h3>Creative Studio</h3>
+                <p>Лендинг • HTML / CSS</p>
             </div>
-            <div class="project-meta">
-                <div>
-                    <h3>Creative Studio</h3>
-                    <p>Лендинг • HTML / CSS</p>
-                </div>
-                <span>↗</span>
+            <span>↗</span>
+        </div>
+    </article>
+    <article class="project-card project-mint">
+        <div class="project-art">
+            <span class="art-window"><i></i><i></i><i></i><b></b><b></b></span><span class="art-big">02</span>
+        </div>
+        <div class="project-meta">
+            <div>
+                <h3>Digital Space</h3>
+                <p>Портфолио • Responsive</p>
             </div>
-        </article>
-        <article class="project-card project-mint">
-            <div class="project-art">
-                <span class="art-window"><i></i><i></i><i></i><b></b><b></b></span><span class="art-big">02</span>
-            </div>
-            <div class="project-meta">
-                <div>
-                    <h3>Digital Space</h3>
-                    <p>Портфолио • Responsive</p>
-                </div>
-                <span>↗</span>
-            </div>
-        </article>-
-            </div>
-            <p class="projects-count" id="projects-count">Пока показаны 2 учебных проекта</p>
+            <span>↗</span>
+        </div>
+    </article>-->
+    </div>
+            <!--<p class="projects-count" id="projects-count">Пока показаны 2 учебных проекта</p>-->
         </section>
 
         <section class="section section-soft" id="statistics">
